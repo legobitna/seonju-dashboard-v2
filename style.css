@@ -38,7 +38,7 @@ button { font: inherit; }
 /* ===================== S-01 LOGIN ===================== */
 .login-screen {
   min-height: 100vh;
-  background: radial-gradient(120% 90% at 80% 0%, #2a1b54 0%, #13102a 45%, #0c0a18 100%);
+  background: radial-gradient(120% 90% at 80% 0%, #f4f1ff 0%, #ffffff 45%, #f5f4f8 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -49,20 +49,20 @@ button { font: inherit; }
 .login-brand-mark {
   width: 34px; height: 34px; border-radius: 9px; background: var(--purple);
   display: flex; align-items: center; justify-content: center;
-  box-shadow: 0 6px 18px rgba(124, 58, 237, .5);
+  box-shadow: 0 6px 18px rgba(124, 58, 237, .3);
 }
 .login-brand-mark span { width: 13px; height: 13px; border-radius: 3px; background: #fff; display: block; }
-.login-brand-text { color: #cfc8e6; font-weight: 700; font-size: 14px; letter-spacing: .08em; }
-.login-title { margin: 0 0 12px; color: #fff; font-size: 38px; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
-.login-sub { margin: 0 0 36px; color: #9d96b5; font-size: 15px; line-height: 1.6; }
-.login-hint { color: #7a7393; font-size: 12px; font-weight: 700; letter-spacing: .06em; margin-bottom: 12px; }
+.login-brand-text { color: var(--purple-dark); font-weight: 700; font-size: 14px; letter-spacing: .08em; }
+.login-title { margin: 0 0 12px; color: var(--ink); font-size: 38px; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+.login-sub { margin: 0 0 36px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.login-hint { color: var(--muted2); font-size: 12px; font-weight: 700; letter-spacing: .06em; margin-bottom: 12px; }
 .role-list { display: flex; flex-direction: column; gap: 12px; }
 .role-btn {
   display: flex; align-items: center; gap: 14px; width: 100%; text-align: left;
-  padding: 16px 18px; border: 1px solid rgba(255, 255, 255, .1); border-radius: 18px;
-  background: rgba(255, 255, 255, .04); cursor: pointer; transition: .16s;
+  padding: 16px 18px; border: 1px solid var(--border); border-radius: 18px;
+  background: #fff; cursor: pointer; transition: .16s; box-shadow: 0 2px 10px rgba(26, 22, 38, .04);
 }
-.role-btn:hover { background: rgba(255, 255, 255, .09); border-color: rgba(124, 58, 237, .6); }
+.role-btn:hover { background: #faf9ff; border-color: rgba(124, 58, 237, .5); box-shadow: 0 4px 16px rgba(124, 58, 237, .12); }
 .role-icon {
   width: 46px; height: 46px; border-radius: 13px; flex: none; color: #fff;
   display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 18px;
@@ -71,9 +71,9 @@ button { font: inherit; }
 .role-icon.manager { background: var(--purple); }
 .role-icon.approver { background: var(--blue); }
 .role-text { flex: 1; }
-.role-name { color: #fff; font-weight: 700; font-size: 16px; }
-.role-desc { color: #9d96b5; font-size: 13px; margin-top: 2px; }
-.role-arrow { color: #6b6488; font-size: 22px; }
+.role-name { color: var(--ink); font-weight: 700; font-size: 16px; }
+.role-desc { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.role-arrow { color: var(--subtle); font-size: 22px; }
 
 /* ===================== APP BAR (dashboard / approval 공통) ===================== */
 .appbar {
